@@ -366,7 +366,7 @@
         var filtered = ITEMS.filter(function (it) {
           if (activeCat !== 'all' && it.category_id !== activeCat) return false;
           if (!nq) return true;
-          if (codeNum !== null && it.code_num === codeNum) return true;
+          if (codeNum !== null) return it.code_num === codeNum;
           var hay = norm(it.label + ' ' + it.code + ' ' + it.video_title + ' ' + (it.short_topic || '') + ' ' +
             it.store + ' ' + it.products.map(function (p) { return p.name + ' ' + (p.role || ''); }).join(' '));
           return hay.indexOf(nq) !== -1;
