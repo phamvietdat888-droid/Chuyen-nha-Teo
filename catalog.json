@@ -4,9 +4,48 @@
   "affiliate_account": "Thắm",
   "affiliate_id": "17382490731",
   "affiliate_transparency_note": "Đây là liên kết tiếp thị liên kết Shopee chính hãng của kênh Chuyện Nhà Tèo; kênh có thể nhận một khoản hoa hồng nhỏ từ Shopee khi cả nhà đặt mua qua link mà giá sản phẩm và ưu đãi bạn nhận không đổi.",
-  "updated_at": "2026-12-29 04:40 (+07:00)",
-  "ready_count": 58,
+  "updated_at": "2026-12-29 06:49 (+07:00)",
+  "ready_count": 59,
   "ready_items": [
+    {
+      "code": "59",
+      "code_num": 59,
+      "label": "Mã 59",
+      "slug": "20261229_09_fashion_05h_trien_lam_tong_tai_tro_ly_nhi_9x16",
+      "video_title": "Bố Lo Đi Cạnh Nữ Tổng Tài Bị Tưởng Là Thư Ký Và Cậu Trợ Lý Nhí Tèo Đòi",
+      "short_topic": "Trang phục Mẹ Tèo & Set đồ nhà Tèo",
+      "category_id": "thoi_trang",
+      "category_label": "Thời trang Nhà Tèo",
+      "store": "Gian hàng chính hãng trên Shopee",
+      "item_count": 4,
+      "is_hold_draft": false,
+      "products": [
+        {
+          "order": 1,
+          "role": "👩 Trang phục Mẹ Tèo",
+          "name": "Trang phục Mẹ Tèo — Áo Blazer Nữ 2 Lớp Phong Cách Hàn Quốc Có Túi Áo",
+          "url": "https://s.shopee.vn/3LTXjrCXh7"
+        },
+        {
+          "order": 2,
+          "role": "👨 Trang phục Bố Tèo",
+          "name": "Trang phục Bố Tèo — Áo Len Dài Tay Cổ Polo Nam Nữ COOLCREW ALD055 Chất",
+          "url": "https://s.shopee.vn/5AvBvApWIo"
+        },
+        {
+          "order": 3,
+          "role": "👦 Trang phục Bé Tèo (4 tuổi)",
+          "name": "Trang phục Bé Tèo (4 tuổi) — Set Áo Sơ Mi Bé Trai Đỏ Đô Dài Tay Kèm",
+          "url": "https://s.shopee.vn/2gDqwgnChK"
+        },
+        {
+          "order": 4,
+          "role": "🛍️ Sản phẩm / Trang phục trong clip",
+          "name": "Trang phục Chị Gái Tèo (5 tuổi) — Set Dạ Áo Bèo Tiểu Thư Chân Váy Tầng",
+          "url": "https://s.shopee.vn/A00RgDt8Q3"
+        }
+      ]
+    },
     {
       "code": "58",
       "code_num": 58,
