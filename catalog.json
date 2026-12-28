@@ -4,9 +4,81 @@
   "affiliate_account": "Thắm",
   "affiliate_id": "17382490731",
   "affiliate_transparency_note": "Đây là liên kết tiếp thị liên kết Shopee chính hãng của kênh Chuyện Nhà Tèo; kênh có thể nhận một khoản hoa hồng nhỏ từ Shopee khi cả nhà đặt mua qua link mà giá sản phẩm và ưu đãi bạn nhận không đổi.",
-  "updated_at": "2026-12-29 03:17 (+07:00)",
-  "ready_count": 56,
+  "updated_at": "2026-12-29 04:40 (+07:00)",
+  "ready_count": 58,
   "ready_items": [
+    {
+      "code": "58",
+      "code_num": 58,
+      "label": "Mã 58",
+      "slug": "20261229_04_reel_04h_sp2_con_gi_trong_chan_an_vung_9x16",
+      "video_title": "Mẹ Hoảng Hốt Kêu 'Có Con Gì Trong Chăn Kìa!' Và Cái Kết Cười Xỉu!",
+      "short_topic": "SP Chính & Set đồ nhà Tèo",
+      "category_id": "gia_dung_doi_song",
+      "category_label": "Gia dụng & Đời sống",
+      "store": "Gian hàng chính hãng trên Shopee",
+      "item_count": 3,
+      "is_hold_draft": false,
+      "products": [
+        {
+          "order": 1,
+          "role": "🛍️ Sản phẩm / Trang phục trong clip",
+          "name": "SP Chính - Chăn tổ ong kem Chăn Kendamil Waffle Màu Kem Vải Tổ Ong 4 Mùa",
+          "url": "https://s.shopee.vn/5frSOK6Ono"
+        },
+        {
+          "order": 2,
+          "role": "👩 Trang phục Mẹ Tèo",
+          "name": "Áo Choàng Ngủ Lụa Mềm Mịn Tay Ren Đỏ Đô (Trang phục Mẹ Tèo)",
+          "url": "https://s.shopee.vn/8poUABEEES"
+        },
+        {
+          "order": 3,
+          "role": "👦 Trang phục Bé Tèo (4 tuổi)",
+          "name": "Bộ Thun Lạnh Tay Dài Quần Dài Bé Trai/Gái Chuchoe Baby (Trang phục Tèo)",
+          "url": "https://s.shopee.vn/6fjza8P3Sr"
+        }
+      ]
+    },
+    {
+      "code": "57",
+      "code_num": 57,
+      "label": "Mã 57",
+      "slug": "20261229_03_reel_04h_sp1_con_gai_dua_tui_cho_me_9x16",
+      "video_title": "Ơ Kìa Con Gái Ơi! Mẹ Chìa Tay Ra Ai Ngờ Bị Giao Luôn Túi Đồ!",
+      "short_topic": "SP Chính & Set đồ nhà Tèo",
+      "category_id": "gia_dung_doi_song",
+      "category_label": "Gia dụng & Đời sống",
+      "store": "Gian hàng chính hãng trên Shopee",
+      "item_count": 4,
+      "is_hold_draft": false,
+      "products": [
+        {
+          "order": 1,
+          "role": "🛍️ Sản phẩm / Trang phục trong clip",
+          "name": "SP Chính - Túi tote đi siêu thị Túi vải canvas YUUMY YTX91 (Thời trang)",
+          "url": "https://s.shopee.vn/9V4Ax2CJqy"
+        },
+        {
+          "order": 2,
+          "role": "🛍️ Sản phẩm / Trang phục trong clip",
+          "name": "Đạo cụ bé cầm - Gấu bông heo hồng Gấu Bông Heo Pig Mặc Váy Đáng Yêu",
+          "url": "https://s.shopee.vn/9fNb9w5XQR"
+        },
+        {
+          "order": 3,
+          "role": "🛍️ Sản phẩm / Trang phục trong clip",
+          "name": "Áo Polo Nam SMART CLASSIC POLO TORANO Cotton Trơn ESTP038",
+          "url": "https://s.shopee.vn/2VuQchDC7O"
+        },
+        {
+          "order": 4,
+          "role": "👧 Trang phục Chị Hai (5 tuổi)",
+          "name": "Sét Váy Hoa Nhí Bé Gái Mùa Hè In 5D Có Lót (Trang phục Chị gái Tèo)",
+          "url": "https://s.shopee.vn/7KzgNKMV3U"
+        }
+      ]
+    },
     {
       "code": "56",
       "code_num": 56,
