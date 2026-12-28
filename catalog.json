@@ -4,9 +4,48 @@
   "affiliate_account": "Thắm",
   "affiliate_id": "17382490731",
   "affiliate_transparency_note": "Đây là liên kết tiếp thị liên kết Shopee chính hãng của kênh Chuyện Nhà Tèo; kênh có thể nhận một khoản hoa hồng nhỏ từ Shopee khi cả nhà đặt mua qua link mà giá sản phẩm và ưu đãi bạn nhận không đổi.",
-  "updated_at": "2026-12-28 22:13 (+07:00)",
-  "ready_count": 54,
+  "updated_at": "2026-12-29 03:04 (+07:00)",
+  "ready_count": 55,
   "ready_items": [
+    {
+      "code": "55",
+      "code_num": 55,
+      "label": "Mã 55",
+      "slug": "20261229_02_reel_02h_sp2_alo_bo_co_vo_roi_9x16",
+      "video_title": "Chị Hai Quát Cô Đừng Gọi Cho Bố & Cú Lật Kèo Của Mẹ!",
+      "short_topic": "SP Chính & Đồ mặc nhà gia đình Tèo",
+      "category_id": "thoi_trang",
+      "category_label": "Thời trang Nhà Tèo",
+      "store": "Gian hàng chính hãng trên Shopee",
+      "item_count": 4,
+      "is_hold_draft": false,
+      "products": [
+        {
+          "order": 1,
+          "role": "👧 Trang phục Chị Hai (5 tuổi)",
+          "name": "SP Chính - Chị gái Tèo Bộ Đồ Ngủ Pijama Bé Gái Dài Tay Lụa Satin Hình",
+          "url": "https://s.shopee.vn/3LTXUJNqa1"
+        },
+        {
+          "order": 2,
+          "role": "👨 Trang phục Bố Tèo",
+          "name": "Bố Tèo Áo thun polo nam MANSALOR kẻ sọc xanh navy sọc kem cotton Pique",
+          "url": "https://s.shopee.vn/3LTXTlEU1H"
+        },
+        {
+          "order": 3,
+          "role": "👦 Trang phục Bé Tèo (4 tuổi)",
+          "name": "Tèo Set quần áo bé trai áo thun dài tay + quần dài yếm jean túi mặt",
+          "url": "https://s.shopee.vn/50blSqi21S"
+        },
+        {
+          "order": 4,
+          "role": "🛍️ Sản phẩm / Trang phục trong clip",
+          "name": "Đạo cụ (Ốp lưng điện thoại) Ốp lưng silicone tai mèo 3D sọc hồng trắng",
+          "url": "https://s.shopee.vn/30qh5CJpjB"
+        }
+      ]
+    },
     {
       "code": "54",
       "code_num": 54,
