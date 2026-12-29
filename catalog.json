@@ -4,9 +4,48 @@
   "affiliate_account": "Thắm",
   "affiliate_id": "17382490731",
   "affiliate_transparency_note": "Đây là liên kết tiếp thị liên kết Shopee chính hãng của kênh Chuyện Nhà Tèo; kênh có thể nhận một khoản hoa hồng nhỏ từ Shopee khi cả nhà đặt mua qua link mà giá sản phẩm và ưu đãi bạn nhận không đổi.",
-  "updated_at": "2026-12-30 04:26 (+07:00)",
-  "ready_count": 65,
+  "updated_at": "2026-12-30 05:36 (+07:00)",
+  "ready_count": 66,
   "ready_items": [
+    {
+      "code": "66",
+      "code_num": 66,
+      "label": "Mã 66",
+      "slug": "20261230_09_fashion_05h_sanh_tiec_ba_the_he_9x16",
+      "video_title": "Bố Mắng Mẹ Mặc Đầm Đẹp Vi Phạm Dự Tiệc Và Cú Thu Phí Bảo Vệ Bà Nội Của",
+      "short_topic": "Váy đầm thiết kế Harper dáng A & Set đồ nhà Tèo",
+      "category_id": "thoi_trang",
+      "category_label": "Thời trang Nhà Tèo",
+      "store": "Gian hàng chính hãng trên Shopee",
+      "item_count": 4,
+      "is_hold_draft": false,
+      "products": [
+        {
+          "order": 1,
+          "role": "🛍️ Sản phẩm / Trang phục trong clip",
+          "name": "Váy đầm thiết kế Harper dáng A dài cổ thuyền xếp ly eo tôn dáng dự",
+          "url": "https://s.shopee.vn/6q3RR84K65"
+        },
+        {
+          "order": 2,
+          "role": "🛍️ Sản phẩm / Trang phục trong clip",
+          "name": "Áo khoác Măng Tô ROWAY chất liệu dạ ép dày dặn đứng form Over Coat",
+          "url": "https://s.shopee.vn/AAJtPIBrUZ"
+        },
+        {
+          "order": 3,
+          "role": "👵 Trang phục Bà Nội Tèo",
+          "name": "Set dạ lông thỏ trung niên LYBEE LV054 áo khoác dạ kèm chân váy xòe",
+          "url": "https://s.shopee.vn/8poVosYlAX"
+        },
+        {
+          "order": 4,
+          "role": "👦 Trang phục Bé Tèo (4 tuổi)",
+          "name": "Set Bộ Gile Bé Trai Fbaby Kèm Áo Sơ Mi, Nơ Công Tử Hàn Quốc",
+          "url": "https://s.shopee.vn/2Lb24yHjVM"
+        }
+      ]
+    },
     {
       "code": "65",
       "code_num": 65,
