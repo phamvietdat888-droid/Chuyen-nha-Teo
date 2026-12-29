@@ -4,9 +4,99 @@
   "affiliate_account": "Thắm",
   "affiliate_id": "17382490731",
   "affiliate_transparency_note": "Đây là liên kết tiếp thị liên kết Shopee chính hãng của kênh Chuyện Nhà Tèo; kênh có thể nhận một khoản hoa hồng nhỏ từ Shopee khi cả nhà đặt mua qua link mà giá sản phẩm và ưu đãi bạn nhận không đổi.",
-  "updated_at": "2026-12-29 07:04 (+07:00)",
-  "ready_count": 59,
+  "updated_at": "2026-12-29 12:55 (+07:00)",
+  "ready_count": 61,
   "ready_items": [
+    {
+      "code": "61",
+      "code_num": 61,
+      "label": "Mã 61",
+      "slug": "20261229_05_tet_12h_sp1_may_han_mieng_tui_9x16",
+      "video_title": "Gói Hạt Điều Vơi Nửa Vẫn Niêm Kín & Pha Hàn Túi Áo Bố Cười Xỉu!",
+      "short_topic": "Máy hàn miệng túi mini cầm tay & Áo dài Tết nhà Tèo",
+      "category_id": "tet_le_hoi",
+      "category_label": "Đồ Tết & Quà biếu",
+      "store": "Gian hàng chính hãng trên Shopee",
+      "item_count": 5,
+      "is_hold_draft": false,
+      "products": [
+        {
+          "order": 1,
+          "role": "🛍️ Sản phẩm / Trang phục trong clip",
+          "name": "Máy hàn miệng túi mini cầm tay Bếp Của Mẹ onici (23162654898)",
+          "url": "https://s.shopee.vn/2gDrLMC43V"
+        },
+        {
+          "order": 2,
+          "role": "👦 Trang phục Bé Tèo (4 tuổi)",
+          "name": "Tèo (4t) Set Áo Dài Bé Trai BEEMO Kem Thêu Vòng Rồng Đỏ (52553972252)",
+          "url": "https://s.shopee.vn/60U9l48DUf"
+        },
+        {
+          "order": 3,
+          "role": "👧 Trang phục Chị Hai (5 tuổi)",
+          "name": "Chị gái Tèo (5t) Áo Dài Kim Hoa Bé Gái H&H 4 Tà (49721821852)",
+          "url": "https://s.shopee.vn/8VBUjgPj0O"
+        },
+        {
+          "order": 4,
+          "role": "👩 Trang phục Mẹ Tèo",
+          "name": "Mẹ Tèo (28t) Áo Dài Nguyệt Xuân Thanh Hà (53421819642) — 364.000đ ·",
+          "url": "https://s.shopee.vn/60U9l83v5h"
+        },
+        {
+          "order": 5,
+          "role": "👨 Trang phục Bố Tèo",
+          "name": "Bố Tèo (30t) Áo Dài Nam Cẩm Vũ Gấm Ánh Kim (46522050466) — 650.000đ ·",
+          "url": "https://s.shopee.vn/6fjqYN40EP"
+        }
+      ]
+    },
+    {
+      "code": "60",
+      "code_num": 60,
+      "label": "Mã 60",
+      "slug": "20261229_06_tet_12h_sp2_kinh_lao_gap_gon_9x16",
+      "video_title": "Tưởng Tèo Giữ Hộp Da Của Bà Làm Đồ Chơi & Sự Thật Cay Sống Mũi!",
+      "short_topic": "Kính lão thị gấp gọn gọng vàng & Áo dài Tết nhà Tèo",
+      "category_id": "tet_le_hoi",
+      "category_label": "Đồ Tết & Quà biếu",
+      "store": "Gian hàng chính hãng trên Shopee",
+      "item_count": 5,
+      "is_hold_draft": false,
+      "products": [
+        {
+          "order": 1,
+          "role": "🛍️ Sản phẩm / Trang phục trong clip",
+          "name": "Kính lão thị gấp gọn gọng vàng kèm bao da và khăn lau T888",
+          "url": "https://s.shopee.vn/3g6OXDPFKF"
+        },
+        {
+          "order": 2,
+          "role": "👵 Trang phục Bà Nội Tèo",
+          "name": "Bà nội Tèo (70t) Set Bộ Đồ Trung Niên Lụa Tay Lỡ Họa Tiết Hoa",
+          "url": "https://s.shopee.vn/3qPojfBcwN"
+        },
+        {
+          "order": 3,
+          "role": "👦 Trang phục Bé Tèo (4 tuổi)",
+          "name": "Tèo (4t) Áo Dài Bé Trai Minh Khang BST Đồng Dao (43136731160)",
+          "url": "https://s.shopee.vn/gSf70Kxu7"
+        },
+        {
+          "order": 4,
+          "role": "👩 Trang phục Mẹ Tèo",
+          "name": "Mẹ Tèo (28t) Áo Dài Dáng Suông Uyển Nhi Cô Ba (43253852100)",
+          "url": "https://s.shopee.vn/8poMq4FKvX"
+        },
+        {
+          "order": 5,
+          "role": "👨 Trang phục Bố Tèo",
+          "name": "Bố Tèo (30t) Áo Dài Cách Tân Nam Trúc Lâm Mộc An (49802157075)",
+          "url": "https://s.shopee.vn/W9Eun5uLa"
+        }
+      ]
+    },
     {
       "code": "59",
       "code_num": 59,
