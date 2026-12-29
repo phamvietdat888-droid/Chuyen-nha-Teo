@@ -4,9 +4,81 @@
   "affiliate_account": "Thắm",
   "affiliate_id": "17382490731",
   "affiliate_transparency_note": "Đây là liên kết tiếp thị liên kết Shopee chính hãng của kênh Chuyện Nhà Tèo; kênh có thể nhận một khoản hoa hồng nhỏ từ Shopee khi cả nhà đặt mua qua link mà giá sản phẩm và ưu đãi bạn nhận không đổi.",
-  "updated_at": "2026-12-30 03:00 (+07:00)",
-  "ready_count": 63,
+  "updated_at": "2026-12-30 04:26 (+07:00)",
+  "ready_count": 65,
   "ready_items": [
+    {
+      "code": "65",
+      "code_num": 65,
+      "label": "Mã 65",
+      "slug": "20261230_04_reel_04h_sp2_dut_chanh_treu_bo_9x16",
+      "video_title": "Mẹ Và Cu Tèo Bắt Tay Trêu Bố, Thả Lát Chanh Vào Miệng Khiến Bố Chua Xé",
+      "short_topic": "Bộ đồ ngủ trẻ em dài tay & Set đồ nhà Tèo",
+      "category_id": "gia_dung_doi_song",
+      "category_label": "Gia dụng & Đời sống",
+      "store": "Gian hàng chính hãng trên Shopee",
+      "item_count": 4,
+      "is_hold_draft": false,
+      "products": [
+        {
+          "order": 1,
+          "role": "👦 Trang phục Bé Tèo (4 tuổi)",
+          "name": "Bộ đồ ngủ trẻ em dài tay kẻ sọc hoạt hình cho bé trai (Tèo)",
+          "url": "https://s.shopee.vn/50bggJpvS2"
+        },
+        {
+          "order": 2,
+          "role": "👩 Trang phục Mẹ Tèo",
+          "name": "Áo sơ mi trắng nữ cổ lệch phối chân váy xòe dài đen (Trang phục Mẹ Tèo)",
+          "url": "https://s.shopee.vn/BWXJCVutg"
+        },
+        {
+          "order": 3,
+          "role": "👨 Trang phục Bố Tèo",
+          "name": "Áo thun có cổ cá sấu THOITRANG24H màu đen (Trang phục Bố Tèo)",
+          "url": "https://s.shopee.vn/7pvyRJkONk"
+        },
+        {
+          "order": 4,
+          "role": "🛍️ Sản phẩm / Trang phục trong clip",
+          "name": "Đạo cụ bếp (Thìa / Muôi inox)",
+          "url": "https://s.shopee.vn/115eIoLdZq"
+        }
+      ]
+    },
+    {
+      "code": "64",
+      "code_num": 64,
+      "label": "Mã 64",
+      "slug": "20261230_03_reel_04h_sp1_canh_bo_the_luoi_9x16",
+      "video_title": "Mẹ Định Nắm Tay Bố, Chị Hai Ôm Chặt Canh Như Thần Giữ Của & Cú Thè Lưỡi",
+      "short_topic": "Sét Váy Hoa Nhí Bé Gái Mùa & Đồ mặc nhà gia đình Tèo",
+      "category_id": "thoi_trang",
+      "category_label": "Thời trang Nhà Tèo",
+      "store": "Gian hàng chính hãng trên Shopee",
+      "item_count": 3,
+      "is_hold_draft": false,
+      "products": [
+        {
+          "order": 1,
+          "role": "⭐ Sản phẩm chính trong clip",
+          "name": "Sét Váy Hoa Nhí Bé Gái Mùa Hè In 5D Có Lót",
+          "url": "https://s.shopee.vn/7KzgNKMV3U"
+        },
+        {
+          "order": 2,
+          "role": "🛍️ Sản phẩm / Trang phục trong clip",
+          "name": "Bộ Pijama Nam Tay Dài Quần Dài Vải Kate Cotton Xám MQ Shop",
+          "url": "https://s.shopee.vn/70Ml3yZVJF"
+        },
+        {
+          "order": 3,
+          "role": "🛍️ Sản phẩm / Trang phục trong clip",
+          "name": "Bộ ga trải giường cotton trơn màu sữa trắng / be Hàn Quốc",
+          "url": "https://s.shopee.vn/1D0rCs3fT"
+        }
+      ]
+    },
     {
       "code": "63",
       "code_num": 63,
