@@ -4,9 +4,48 @@
   "affiliate_account": "Thắm",
   "affiliate_id": "17382490731",
   "affiliate_transparency_note": "Đây là liên kết tiếp thị liên kết Shopee chính hãng của kênh Chuyện Nhà Tèo; kênh có thể nhận một khoản hoa hồng nhỏ từ Shopee khi cả nhà đặt mua qua link mà giá sản phẩm và ưu đãi bạn nhận không đổi.",
-  "updated_at": "2026-12-30 06:03 (+07:00)",
-  "ready_count": 66,
+  "updated_at": "2026-12-30 12:47 (+07:00)",
+  "ready_count": 67,
   "ready_items": [
+    {
+      "code": "67",
+      "code_num": 67,
+      "label": "Mã 67",
+      "slug": "20261230_03_heart_12h_may_cat_long_xu_9x16",
+      "video_title": "Tưởng Tèo Cạo Rách Áo Len Cũ Của Mẹ & Sự Thật Cay Sống Mũi!",
+      "short_topic": "ICON Máy Cắt Lông Xù Quần Áo & Set đồ nhà Tèo",
+      "category_id": "gia_dung_doi_song",
+      "category_label": "Gia dụng & Đời sống",
+      "store": "Gian hàng chính hãng trên Shopee",
+      "item_count": 4,
+      "is_hold_draft": false,
+      "products": [
+        {
+          "order": 1,
+          "role": "🛍️ Sản phẩm / Trang phục trong clip",
+          "name": "ICON Máy Cắt Lông Xù Quần Áo Màn Hình LED 6 Lưỡi – 3 Tốc Độ Quay",
+          "url": "https://s.shopee.vn/1LiVLj1Wmv"
+        },
+        {
+          "order": 2,
+          "role": "👩 Trang phục Mẹ Tèo",
+          "name": "Mẹ Tèo (28t) SALE TẾT Bộ Quần Áo Nỉ Nữ Áo Cổ Bẻ Chữ V Dài Tay Kèm Quần",
+          "url": "https://s.shopee.vn/2qXJ8gPTpb"
+        },
+        {
+          "order": 3,
+          "role": "👨 Trang phục Bố Tèo",
+          "name": "Bố Tèo (30t) Áo Len Nam Dệt Vặn Thừng Cổ Tròn Tay Dài Form Rộng Thời",
+          "url": "https://s.shopee.vn/6L7BJAFLNV"
+        },
+        {
+          "order": 4,
+          "role": "👧 Trang phục Chị Hai (5 tuổi)",
+          "name": "Tèo (4t) Bộ Quần Áo Thu Đông Bé Trai Bé Gái Chất Nỉ Bông Tàu Hình Gấu",
+          "url": "https://s.shopee.vn/40jGWvVoXd"
+        }
+      ]
+    },
     {
       "code": "66",
       "code_num": 66,
