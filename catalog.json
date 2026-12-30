@@ -4,7 +4,7 @@
   "affiliate_account": "Thắm",
   "affiliate_id": "17382490731",
   "affiliate_transparency_note": "Đây là liên kết tiếp thị liên kết Shopee chính hãng của kênh Chuyện Nhà Tèo; kênh có thể nhận một khoản hoa hồng nhỏ từ Shopee khi cả nhà đặt mua qua link mà giá sản phẩm và ưu đãi bạn nhận không đổi.",
-  "updated_at": "2026-12-30 17:00 (+07:00)",
+  "updated_at": "2026-12-30 17:04 (+07:00)",
   "ready_count": 68,
   "ready_items": [
     {
@@ -1221,7 +1221,7 @@
       "category_label": "Gia dụng & Đời sống",
       "store": "Gian hàng chính hãng trên Shopee",
       "item_count": 4,
-      "is_hold_draft": false,
+      "is_hold_draft": true,
       "products": [
         {
           "order": 1,
