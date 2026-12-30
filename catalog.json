@@ -4,9 +4,48 @@
   "affiliate_account": "Thắm",
   "affiliate_id": "17382490731",
   "affiliate_transparency_note": "Đây là liên kết tiếp thị liên kết Shopee chính hãng của kênh Chuyện Nhà Tèo; kênh có thể nhận một khoản hoa hồng nhỏ từ Shopee khi cả nhà đặt mua qua link mà giá sản phẩm và ưu đãi bạn nhận không đổi.",
-  "updated_at": "2026-12-30 17:04 (+07:00)",
-  "ready_count": 68,
+  "updated_at": "2026-12-31 03:35 (+07:00)",
+  "ready_count": 69,
   "ready_items": [
+    {
+      "code": "69",
+      "code_num": 69,
+      "label": "Mã 69",
+      "slug": "20261231_01_dna_03h_dong_ho_dem_nguoc_9x16",
+      "video_title": "Bố Tuyên Bố Bấm Giờ Xử Nghiêm Con & Cú Lật Kèo Đồng Phạm Bị Mẹ Bắt Sống!",
+      "short_topic": " & Đồ mặc nhà gia đình Tèo",
+      "category_id": "gia_dung_doi_song",
+      "category_label": "Gia dụng & Đời sống",
+      "store": "Gian hàng chính hãng trên Shopee",
+      "item_count": 4,
+      "is_hold_draft": false,
+      "products": [
+        {
+          "order": 1,
+          "role": "🛍️ Sản phẩm / Trang phục trong clip",
+          "name": "",
+          "url": "https://s.shopee.vn/7AgJIOGFp5"
+        },
+        {
+          "order": 2,
+          "role": "👨 Trang phục Bố Tèo",
+          "name": "Bộ Pijama Đũi Hàn Dài Tay Kẻ Caro Nâu Trắng (19676346609) (Bố Tèo)",
+          "url": "https://s.shopee.vn/AKdL4ELOTZ"
+        },
+        {
+          "order": 3,
+          "role": "👩 Trang phục Mẹ Tèo",
+          "name": "Bộ Mặc Nhà Pyjama Pazzini Hồng Phấn SW009 (52819108656) (Mẹ Tèo)",
+          "url": "https://s.shopee.vn/4VfY7Wthzd"
+        },
+        {
+          "order": 4,
+          "role": "👦 Trang phục Bé Tèo (4 tuổi)",
+          "name": "Bộ Cotton Dài Tay Thêu Mỏ Neo Bernie (22973551547) (Tèo)",
+          "url": "https://s.shopee.vn/2qXK8UHFSa"
+        }
+      ]
+    },
     {
       "code": "68",
       "code_num": 68,
