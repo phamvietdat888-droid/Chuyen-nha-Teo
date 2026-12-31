@@ -4,9 +4,48 @@
   "affiliate_account": "Thắm",
   "affiliate_id": "17382490731",
   "affiliate_transparency_note": "Đây là liên kết tiếp thị liên kết Shopee chính hãng của kênh Chuyện Nhà Tèo; kênh có thể nhận một khoản hoa hồng nhỏ từ Shopee khi cả nhà đặt mua qua link mà giá sản phẩm và ưu đãi bạn nhận không đổi.",
-  "updated_at": "2026-12-31 06:04 (+07:00)",
-  "ready_count": 70,
+  "updated_at": "2026-12-31 14:16 (+07:00)",
+  "ready_count": 71,
   "ready_items": [
+    {
+      "code": "71",
+      "code_num": 71,
+      "label": "Mã 71",
+      "slug": "20261231_03_heart_12h_bon_ngam_chan_9x16",
+      "video_title": "Tưởng Tèo Nghịch Hộp Đen Giữa Nhà & Sự Thật Cay Sống Mũi!",
+      "short_topic": "Bồn Ngâm Chân Massage DELAX Gấp Gọn & Set đồ nhà Tèo",
+      "category_id": "gia_dung_doi_song",
+      "category_label": "Gia dụng & Đời sống",
+      "store": "Gian hàng chính hãng trên Shopee",
+      "item_count": 4,
+      "is_hold_draft": false,
+      "products": [
+        {
+          "order": 1,
+          "role": "⭐ Sản phẩm chính trong clip",
+          "name": "Bồn Ngâm Chân Massage DELAX Gấp Gọn, Mát Xa 24 Con Lăn, 14 Mức Nhiệt",
+          "url": "https://s.shopee.vn/3Vn1dGOjoG"
+        },
+        {
+          "order": 2,
+          "role": "👵 Trang phục Bà Nội Tèo",
+          "name": "Đồ bộ nữ trung niên thu đông vải nhung cao cấp cổ tròn cho bà cho mẹ",
+          "url": "https://s.shopee.vn/80FQzcEJlE"
+        },
+        {
+          "order": 3,
+          "role": "👨 Trang phục Bố Tèo",
+          "name": "Bộ Quần Áo Nỉ Nam Nữ GUNO Cổ Tròn Quần Ống Suông Thêu Logo Thời Trang",
+          "url": "https://s.shopee.vn/5AvFcQfol2"
+        },
+        {
+          "order": 4,
+          "role": "👧 Trang phục Chị Hai (5 tuổi)",
+          "name": "Bộ Nỉ Cho Bé Trai Bé Gái Heykidz Cổ Polo Phối Khóa Kéo Basic Mặc Thu",
+          "url": "https://s.shopee.vn/AUwlyFUOID"
+        }
+      ]
+    },
     {
       "code": "70",
       "code_num": 70,
