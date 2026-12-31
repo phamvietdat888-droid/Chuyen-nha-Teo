@@ -4,9 +4,36 @@
   "affiliate_account": "Thắm",
   "affiliate_id": "17382490731",
   "affiliate_transparency_note": "Đây là liên kết tiếp thị liên kết Shopee chính hãng của kênh Chuyện Nhà Tèo; kênh có thể nhận một khoản hoa hồng nhỏ từ Shopee khi cả nhà đặt mua qua link mà giá sản phẩm và ưu đãi bạn nhận không đổi.",
-  "updated_at": "2026-12-31 17:04 (+07:00)",
-  "ready_count": 72,
+  "updated_at": "2027-01-01 03:32 (+07:00)",
+  "ready_count": 73,
   "ready_items": [
+    {
+      "code": "73",
+      "code_num": 73,
+      "label": "Mã 73",
+      "slug": "20270101_01_dna_03h_bang_bong_ro_treo_cua_9x16",
+      "video_title": "Bố Tịch Thu Bóng Hứa Xử Nghiêm Con & Cú Lật Kèo Úp Rổ Đêm Khuya Bị Mẹ",
+      "short_topic": "Bộ Ngủ Pijama Đũi Hàn Cao Cấp & Set đồ nhà Tèo",
+      "category_id": "thoi_trang",
+      "category_label": "Thời trang Nhà Tèo",
+      "store": "Gian hàng chính hãng trên Shopee",
+      "item_count": 2,
+      "is_hold_draft": false,
+      "products": [
+        {
+          "order": 1,
+          "role": "👨 Trang phục Bố Tèo",
+          "name": "Bộ Ngủ Pijama Đũi Hàn Cao Cấp Dài Tay Kẻ Caro Nâu Trắng BĐ07 (Bố Tèo)",
+          "url": "https://s.shopee.vn/AKdL4ELOTZ"
+        },
+        {
+          "order": 2,
+          "role": "👩 Trang phục Mẹ Tèo",
+          "name": "Bộ Mặc Nhà Pyjama Dài Tay Thu Đông Pazzini Hồng Phấn SW009 (Mẹ Tèo)",
+          "url": "https://s.shopee.vn/4VfY7Wthzd"
+        }
+      ]
+    },
     {
       "code": "72",
       "code_num": 72,
