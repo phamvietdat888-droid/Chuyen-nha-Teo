@@ -4,9 +4,48 @@
   "affiliate_account": "Thắm",
   "affiliate_id": "17382490731",
   "affiliate_transparency_note": "Đây là liên kết tiếp thị liên kết Shopee chính hãng của kênh Chuyện Nhà Tèo; kênh có thể nhận một khoản hoa hồng nhỏ từ Shopee khi cả nhà đặt mua qua link mà giá sản phẩm và ưu đãi bạn nhận không đổi.",
-  "updated_at": "2027-01-01 06:34 (+07:00)",
-  "ready_count": 74,
+  "updated_at": "2027-01-01 13:12 (+07:00)",
+  "ready_count": 75,
   "ready_items": [
+    {
+      "code": "75",
+      "code_num": 75,
+      "label": "Mã 75",
+      "slug": "20270101_03_heart_12h_goi_ke_co_bo_9x16",
+      "video_title": "Bố Tưởng Tèo Chiếm Ghế Giữ Vòng Xám & Lý Do Cay Sống Mũi!",
+      "short_topic": "Gối kê cổ chữ U cao cấp & Đồ mặc nhà gia đình Tèo",
+      "category_id": "gia_dung_doi_song",
+      "category_label": "Gia dụng & Đời sống",
+      "store": "Gian hàng chính hãng trên Shopee",
+      "item_count": 4,
+      "is_hold_draft": false,
+      "products": [
+        {
+          "order": 1,
+          "role": "⭐ Sản phẩm chính trong clip",
+          "name": "Gối kê cổ chữ U cao cấp CECILA GỐI NỆM Y TẾ cao su non thiết kế công",
+          "url": "https://s.shopee.vn/70MvHwt5Sj"
+        },
+        {
+          "order": 2,
+          "role": "👨 Trang phục Bố Tèo",
+          "name": "Bộ Đồ Nam Nữ Mặc Nhà Kẻ Viền Trẻ Trung Chất Tổ Ong Dài Tay BN05",
+          "url": "https://s.shopee.vn/7AgLUHaJwu"
+        },
+        {
+          "order": 3,
+          "role": "👧 Trang phục Chị Hai (5 tuổi)",
+          "name": "SEUNKIDS Bộ Pijama Dài Tay Thu Đông Kem In Cún Táo Đỏ Mềm Mịn",
+          "url": "https://s.shopee.vn/9fNgSu3ipO"
+        },
+        {
+          "order": 4,
+          "role": "👦 Trang phục Bé Tèo (4 tuổi)",
+          "name": "SEUNKIDS Bộ Dài Tay Cotton Hàn Kem Viền Đỏ Nấm Rừng Thu Đông Cho Bé",
+          "url": "https://s.shopee.vn/1gLOwDlBCN"
+        }
+      ]
+    },
     {
       "code": "74",
       "code_num": 74,
