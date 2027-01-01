@@ -4,9 +4,42 @@
   "affiliate_account": "Thắm",
   "affiliate_id": "17382490731",
   "affiliate_transparency_note": "Đây là liên kết tiếp thị liên kết Shopee chính hãng của kênh Chuyện Nhà Tèo; kênh có thể nhận một khoản hoa hồng nhỏ từ Shopee khi cả nhà đặt mua qua link mà giá sản phẩm và ưu đãi bạn nhận không đổi.",
-  "updated_at": "2027-01-01 16:52 (+07:00)",
-  "ready_count": 76,
+  "updated_at": "2027-01-02 03:42 (+07:00)",
+  "ready_count": 77,
   "ready_items": [
+    {
+      "code": "77",
+      "code_num": 77,
+      "label": "Mã 77",
+      "slug": "20270102_01_dna_03h_bo_dam_dai_bang_9x16",
+      "video_title": "Bố Tịch Thu Bộ Đàm Hứa Dẹp Mật Vụ & Cú Phản Phé 'Đại Bàng' Bị Mẹ Bắt Sống!",
+      "short_topic": "Bộ Đồ Nam Nữ Mặc Nhà Kẻ & Đồ mặc nhà gia đình Tèo",
+      "category_id": "gia_dung_doi_song",
+      "category_label": "Gia dụng & Đời sống",
+      "store": "Gian hàng chính hãng trên Shopee",
+      "item_count": 3,
+      "is_hold_draft": false,
+      "products": [
+        {
+          "order": 1,
+          "role": "👨 Trang phục Bố Tèo",
+          "name": "Bộ Đồ Nam Nữ Mặc Nhà Kẻ Viền Trẻ Trung Chất Tổ Ong Dài Tay BN05 (Bố Tèo)",
+          "url": "https://s.shopee.vn/7AgLUHaJwu"
+        },
+        {
+          "order": 2,
+          "role": "🛍️ Sản phẩm / Trang phục trong clip",
+          "name": "Bộ đồ ngủ nữ pijama nhung tăm mềm mướt dài tay quần dài, set đồ mặc",
+          "url": "https://s.shopee.vn/7pw0xEcYD2"
+        },
+        {
+          "order": 3,
+          "role": "👦 Trang phục Bé Tèo (4 tuổi)",
+          "name": "Đồ Bộ Cho Bé Embes, Bộ Dài Tay Thu Đông Kẻ Ngang Chất Cotton Mềm Mịn (Tèo)",
+          "url": "https://s.shopee.vn/6fk3ZAK8tm"
+        }
+      ]
+    },
     {
       "code": "76",
       "code_num": 76,
