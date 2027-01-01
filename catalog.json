@@ -4,9 +4,48 @@
   "affiliate_account": "Thắm",
   "affiliate_id": "17382490731",
   "affiliate_transparency_note": "Đây là liên kết tiếp thị liên kết Shopee chính hãng của kênh Chuyện Nhà Tèo; kênh có thể nhận một khoản hoa hồng nhỏ từ Shopee khi cả nhà đặt mua qua link mà giá sản phẩm và ưu đãi bạn nhận không đổi.",
-  "updated_at": "2027-01-01 13:12 (+07:00)",
-  "ready_count": 75,
+  "updated_at": "2027-01-01 16:52 (+07:00)",
+  "ready_count": 76,
   "ready_items": [
+    {
+      "code": "76",
+      "code_num": 76,
+      "label": "Mã 76",
+      "slug": "20270101_04_mirror_16h_thung_rac_cam_bien_9x16",
+      "video_title": "Bố Nổ To 'Bữa Này Anh Tự Nấu' Và Pha Vẫy Tay Mở Nắp Của Tèo!",
+      "short_topic": "Thùng Rác Tự Cảm Ứng Thông Minh & Set đồ nhà Tèo",
+      "category_id": "gia_dung_doi_song",
+      "category_label": "Gia dụng & Đời sống",
+      "store": "Gian hàng chính hãng trên Shopee",
+      "item_count": 4,
+      "is_hold_draft": false,
+      "products": [
+        {
+          "order": 1,
+          "role": "⭐ Sản phẩm chính trong clip",
+          "name": "Thùng Rác Tự Cảm Ứng Thông Minh Deli Vusign Tự Động Đóng Mở 13L - Cảm",
+          "url": "https://s.shopee.vn/4qIQyS6PDY"
+        },
+        {
+          "order": 2,
+          "role": "👨 Trang phục Bố Tèo",
+          "name": "Áo len dài tay ROWAY PREMIUM chất liệu len cotton cổ bẻ (Màu nâu cà phê)",
+          "url": "https://s.shopee.vn/5qAyAOZiTt"
+        },
+        {
+          "order": 3,
+          "role": "👩 Trang phục Mẹ Tèo",
+          "name": "Áo cardigan len lông thỏ mịn dày dặn khuy bọc Hàn Quốc (Màu vàng bơ kem)",
+          "url": "https://s.shopee.vn/3qPtmkFqhd"
+        },
+        {
+          "order": 4,
+          "role": "👦 Trang phục Bé Tèo (4 tuổi)",
+          "name": "Bộ giữ nhiệt bé trai cotton nỉ Dralon DINOKING DB47 (Kẻ ngang xanh slate)",
+          "url": "https://s.shopee.vn/3qPtmlo5oo"
+        }
+      ]
+    },
     {
       "code": "75",
       "code_num": 75,
