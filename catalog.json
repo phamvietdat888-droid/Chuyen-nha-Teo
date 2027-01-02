@@ -4,9 +4,42 @@
   "affiliate_account": "Thắm",
   "affiliate_id": "17382490731",
   "affiliate_transparency_note": "Đây là liên kết tiếp thị liên kết Shopee chính hãng của kênh Chuyện Nhà Tèo; kênh có thể nhận một khoản hoa hồng nhỏ từ Shopee khi cả nhà đặt mua qua link mà giá sản phẩm và ưu đãi bạn nhận không đổi.",
-  "updated_at": "2027-01-02 13:04 (+07:00)",
-  "ready_count": 78,
+  "updated_at": "2027-01-02 16:34 (+07:00)",
+  "ready_count": 79,
   "ready_items": [
+    {
+      "code": "79",
+      "code_num": 79,
+      "label": "Mã 79",
+      "slug": "20270102_04_mirror_16h_may_suoi_gom_28_do_9x16",
+      "video_title": "Bố Khoe 'Rèn Chịu Lạnh Không Bật Sưởi' & Cú Bấm Điều Khiển Của Tèo!",
+      "short_topic": "Bộ Ngủ Pijama Đũi Hàn Cao Cấp & Set đồ nhà Tèo",
+      "category_id": "thoi_trang",
+      "category_label": "Thời trang Nhà Tèo",
+      "store": "Gian hàng chính hãng trên Shopee",
+      "item_count": 3,
+      "is_hold_draft": false,
+      "products": [
+        {
+          "order": 1,
+          "role": "🛍️ Sản phẩm / Trang phục trong clip",
+          "name": "Bộ Ngủ Pijama Đũi Hàn Cao Cấp Dài Tay Kẻ Caro Nâu Trắng BĐ07",
+          "url": "https://s.shopee.vn/AKdL4ELOTZ"
+        },
+        {
+          "order": 2,
+          "role": "🛍️ Sản phẩm / Trang phục trong clip",
+          "name": "Bộ mặc nhà Pyjama dài tay thu đông Pazzini cổ bẻ hồng phấn SW009",
+          "url": "https://s.shopee.vn/4VfY7Wthzd"
+        },
+        {
+          "order": 3,
+          "role": "🛍️ Sản phẩm / Trang phục trong clip",
+          "name": "SEUNKIDS Bộ Dài Tay Cotton Hàn Kem Viền Đỏ Nấm Rừng Thu Đông Cho Bé",
+          "url": "https://s.shopee.vn/1gLOwDlBCN"
+        }
+      ]
+    },
     {
       "code": "78",
       "code_num": 78,
